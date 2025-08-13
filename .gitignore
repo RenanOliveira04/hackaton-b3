@@ -1,0 +1,12 @@
+# n8n runtime data (volume do container)
+n8n_data/
+
+# Dotenv
+.env
+.env.*
+
+# SO
+.DS_Store
+Thumbs.db
+
+
